@@ -6,6 +6,14 @@
     "node",
     "chai"
   ],
+  "homepage": "https://github.com/git0664/backend#readme",
+  "bugs": {
+    "url": "https://github.com/git0664/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/git0664/backend.git"
+  },
   "license": "ISC",
   "author": "raj tripathi",
   "type": "commonjs",
@@ -16,5 +24,6 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {}
 }
