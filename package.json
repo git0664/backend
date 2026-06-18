@@ -4,7 +4,7 @@
   "description": "a basic app to deploy",
   "keywords": [
     "node",
-    "chai"
+    "javascript"
   ],
   "homepage": "https://github.com/git0664/backend#readme",
   "bugs": {
@@ -15,15 +15,17 @@
     "url": "git+https://github.com/git0664/backend.git"
   },
   "license": "ISC",
-  "author": "raj tripathi",
-  "type": "commonjs",
+  "author": "Raj Tripathi",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "dev": "nodemon src/index.js"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
